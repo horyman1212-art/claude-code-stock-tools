@@ -1,0 +1,4 @@
+# デモ共通の依存（入口シリーズは全て無料・APIキー不要）
+yfinance>=0.2
+matplotlib>=3.8
+pandas>=2.0

@@ -1,0 +1,30 @@
+# Python
+.venv/
+venv/
+__pycache__/
+*.pyc
+
+# 実行で生成される成果物（公開不要）
+*_result.json
+*_chart.png
+*.png
+
+# 秘密情報（中級フェーズ以降のJ-Quants等。絶対にコミットしない）
+.env
+.env.local
+*.key
+secrets/
+
+# OS
+.DS_Store
+
+# --- 公開境界 ---
+# 公開GitHub funnel に載せるのは demos/ + README + DISCLAIMER + requirements のみ。
+# 以下は非公開プレイブック（台本・投稿戦略・差別化メモ＝実エッジへの言及）。
+# 誤って public に push しないよう除外。版管理したい場合は private repo / trading/ にミラーする。
+content/
+docs/strategy.md
+tasks/
+# LP は別途 Vercel に直接デプロイ（demosコードrepoには含めない）
+lp/
+_preview_*.png
